@@ -5,7 +5,7 @@ import LogoLoop from "./LogoLoop";
 import { SiReact, SiNextdotjs, SiTypescript, SiTailwindcss } from "react-icons/si";
 
 import ProfileCard from "./ProfileCard";
-import profileImg from "./assets/was.jpeg";
+import profileImg from "./assets/react.svg";
 
 const PROFILE = {
   name: "Aravind Balaji Pro",
